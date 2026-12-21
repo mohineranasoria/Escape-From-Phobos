@@ -8,7 +8,8 @@ Official solution repository for **Team Stella** competing in **SpaceTeams Unive
 ## 🥈 2nd Place — International Leader Board (NASA Texas Space Grant Consortium)
 
 <p align="center">
-  <img src="docs/team-stella-2nd-place.jpg" alt="AAUB Team Stella — 2nd Place International Leader Board (Escape from Phobos)" width="540" />
+  <img src="docs/team-stella-2nd-place.jpg" alt="AAUB Team Stella — 2nd Place International Leader Board (Escape from Phobos)" width="460" />
+  <img src="docs/international-leaderboard.jpg" alt="Official International Leaderboard — 2nd Place Stella (Bangladesh)" width="460" />
 </p>
 
 ---
