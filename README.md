@@ -5,6 +5,12 @@
 
 Official solution repository for **Team Stella** competing in **SpaceTeams University #4 (STU4) — Fall 2026: "Escape from Phobos"** on SpaceTeamsPRO v0.55.0 (`SimDynamX/STU4-Sim` commit `0d753a2`, `Backend Sim Version: 2026/11/11`).
 
+## 🥈 2nd Place — International Leader Board (NASA Texas Space Grant Consortium)
+
+<p align="center">
+  <img src="docs/team-stella-2nd-place.jpg" alt="AAUB Team Stella — 2nd Place International Leader Board (Escape from Phobos)" width="540" />
+</p>
+
 ---
 
 ## 🛰️ Mission & Challenge Overview
